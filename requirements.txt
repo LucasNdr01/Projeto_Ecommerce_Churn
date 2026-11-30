@@ -7,3 +7,4 @@ imbalanced-learn
 fastapi
 uvicorn
 joblib
+pydantic
