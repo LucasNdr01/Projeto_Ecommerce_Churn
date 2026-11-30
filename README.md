@@ -94,7 +94,7 @@ Projeto_Ecommerce_Churn/
 │   └── schemas.py
 │
 ├── data/
-│   └── E Comm.csv
+│   └── E Commerce Dataset.xlsx - E Comm.csv
 │
 ├── models/
 │   └── modelo_churn.pkl
